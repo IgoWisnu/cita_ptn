@@ -1,0 +1,9 @@
+node_modules/
+.env
+.DS_Store
+dist/
+logs/
+*.log
+npm-debug.log*
+citaptn-firebase-service.json
+prd.md

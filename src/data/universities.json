@@ -1,0 +1,734 @@
+[
+  {
+    "name": "Universitas Gadjah Mada (UGM)",
+    "city": "Daerah Istimewa Yogyakarta",
+    "type": "universitas",
+    "logoUrl": "https://logo.clearbit.com/ugm.ac.id"
+  },
+  {
+    "name": "Universitas Indonesia (UI)",
+    "city": "DKI Jakarta",
+    "type": "universitas",
+    "logoUrl": "https://logo.clearbit.com/ui.ac.id"
+  },
+  {
+    "name": "Universitas Sumatera Utara (USU)",
+    "city": "Sumatera Utara",
+    "type": "universitas",
+    "logoUrl": "https://logo.clearbit.com/usu.ac.id"
+  },
+  {
+    "name": "Universitas Airlangga (UNAIR)",
+    "city": "Jawa Timur",
+    "type": "universitas",
+    "logoUrl": "https://logo.clearbit.com/unair.ac.id"
+  },
+  {
+    "name": "Universitas Hasanuddin (UNHAS)",
+    "city": "Sulawesi Selatan",
+    "type": "universitas",
+    "logoUrl": "https://logo.clearbit.com/unhas.ac.id"
+  },
+  {
+    "name": "Universitas Andalas (UNAND)",
+    "city": "Sumatera Barat",
+    "type": "universitas",
+    "logoUrl": "https://logo.clearbit.com/unand.ac.id"
+  },
+  {
+    "name": "Universitas Padjadjaran (UNPAD)",
+    "city": "Jawa Barat",
+    "type": "universitas",
+    "logoUrl": "https://logo.clearbit.com/unpad.ac.id"
+  },
+  {
+    "name": "Universitas Diponegoro (UNDIP)",
+    "city": "Jawa Tengah",
+    "type": "universitas",
+    "logoUrl": "https://logo.clearbit.com/undip.ac.id"
+  },
+  {
+    "name": "Universitas Sriwijaya (UNSRI)",
+    "city": "Sumatera Selatan",
+    "type": "universitas",
+    "logoUrl": "https://logo.clearbit.com/unsri.ac.id"
+  },
+  {
+    "name": "Universitas Lambung Mangkurat (ULM)",
+    "city": "Kalimantan Selatan",
+    "type": "universitas",
+    "logoUrl": "https://logo.clearbit.com/ulm.ac.id"
+  },
+  {
+    "name": "Universitas Syiah Kuala (USK)",
+    "city": "Aceh",
+    "type": "universitas",
+    "logoUrl": "https://logo.clearbit.com/usk.ac.id"
+  },
+  {
+    "name": "Universitas Sam Ratulangi (UNSRAT)",
+    "city": "Sulawesi Utara",
+    "type": "universitas",
+    "logoUrl": "https://logo.clearbit.com/unsrat.ac.id"
+  },
+  {
+    "name": "Universitas Udayana (UNUD)",
+    "city": "Bali",
+    "type": "universitas",
+    "logoUrl": "https://logo.clearbit.com/unud.ac.id"
+  },
+  {
+    "name": "Universitas Nusa Cendana (UNDANA)",
+    "city": "Nusa Tenggara Timur",
+    "type": "universitas",
+    "logoUrl": "https://logo.clearbit.com/undana.ac.id"
+  },
+  {
+    "name": "Universitas Mulawarman (UNMUL)",
+    "city": "Kalimantan Timur",
+    "type": "universitas",
+    "logoUrl": "https://logo.clearbit.com/unmul.ac.id"
+  },
+  {
+    "name": "Universitas Mataram (UNRAM)",
+    "city": "Nusa Tenggara Barat",
+    "type": "universitas",
+    "logoUrl": "https://logo.clearbit.com/unram.ac.id"
+  },
+  {
+    "name": "Universitas Riau (UNRI)",
+    "city": "Riau",
+    "type": "universitas",
+    "logoUrl": "https://logo.clearbit.com/unri.ac.id"
+  },
+  {
+    "name": "Universitas Cenderawasih (UNCEN)",
+    "city": "Papua",
+    "type": "universitas",
+    "logoUrl": "https://logo.clearbit.com/uncen.ac.id"
+  },
+  {
+    "name": "Universitas Brawijaya (UB)",
+    "city": "Jawa Timur",
+    "type": "universitas",
+    "logoUrl": "https://logo.clearbit.com/ub.ac.id"
+  },
+  {
+    "name": "Universitas Jambi (UNJA)",
+    "city": "Jambi",
+    "type": "universitas",
+    "logoUrl": "https://logo.clearbit.com/unja.ac.id"
+  },
+  {
+    "name": "Universitas Pattimura (UNPATTI)",
+    "city": "Maluku",
+    "type": "universitas",
+    "logoUrl": "https://logo.clearbit.com/unpatti.ac.id"
+  },
+  {
+    "name": "Universitas Tanjungpura (UNTAN)",
+    "city": "Kalimantan Barat",
+    "type": "universitas",
+    "logoUrl": "https://logo.clearbit.com/untan.ac.id"
+  },
+  {
+    "name": "Universitas Jenderal Soedirman (UNSOED)",
+    "city": "Jawa Tengah",
+    "type": "universitas",
+    "logoUrl": "https://logo.clearbit.com/unsoed.ac.id"
+  },
+  {
+    "name": "Universitas Palangka Raya (UPR)",
+    "city": "Kalimantan Tengah",
+    "type": "universitas",
+    "logoUrl": "https://logo.clearbit.com/upr.ac.id"
+  },
+  {
+    "name": "Universitas Jember (UNEJ)",
+    "city": "Jawa Timur",
+    "type": "universitas",
+    "logoUrl": "https://logo.clearbit.com/unej.ac.id"
+  },
+  {
+    "name": "Universitas Lampung (UNILA)",
+    "city": "Lampung",
+    "type": "universitas",
+    "logoUrl": "https://logo.clearbit.com/unila.ac.id"
+  },
+  {
+    "name": "Universitas Sebelas Maret (UNS)",
+    "city": "Jawa Tengah",
+    "type": "universitas",
+    "logoUrl": "https://logo.clearbit.com/uns.ac.id"
+  },
+  {
+    "name": "Universitas Tadulako (UNTAD)",
+    "city": "Sulawesi Tengah",
+    "type": "universitas",
+    "logoUrl": "https://logo.clearbit.com/untad.ac.id"
+  },
+  {
+    "name": "Universitas Halu Oleo (UHO)",
+    "city": "Sulawesi Tenggara",
+    "type": "universitas",
+    "logoUrl": "https://logo.clearbit.com/uho.ac.id"
+  },
+  {
+    "name": "Universitas Bengkulu (UNIB)",
+    "city": "Bengkulu",
+    "type": "universitas",
+    "logoUrl": "https://logo.clearbit.com/unib.ac.id"
+  },
+  {
+    "name": "Universitas Terbuka (UT)",
+    "city": "Banten",
+    "type": "universitas",
+    "logoUrl": "https://logo.clearbit.com/ut.ac.id"
+  },
+  {
+    "name": "Universitas Negeri Padang (UNP)",
+    "city": "Sumatera Barat",
+    "type": "universitas",
+    "logoUrl": "https://logo.clearbit.com/unp.ac.id"
+  },
+  {
+    "name": "Universitas Negeri Malang (UM)",
+    "city": "Jawa Timur",
+    "type": "universitas",
+    "logoUrl": "https://logo.clearbit.com/um.ac.id"
+  },
+  {
+    "name": "Universitas Pendidikan Indonesia (UPI)",
+    "city": "Jawa Barat",
+    "type": "universitas",
+    "logoUrl": "https://logo.clearbit.com/upi.ac.id"
+  },
+  {
+    "name": "Universitas Negeri Manado (UNIMA)",
+    "city": "Sulawesi Utara",
+    "type": "universitas",
+    "logoUrl": "https://logo.clearbit.com/unima.ac.id"
+  },
+  {
+    "name": "Universitas Negeri Makassar (UNM)",
+    "city": "Sulawesi Selatan",
+    "type": "universitas",
+    "logoUrl": "https://logo.clearbit.com/unm.ac.id"
+  },
+  {
+    "name": "Universitas Negeri Jakarta (UNJ)",
+    "city": "DKI Jakarta",
+    "type": "universitas",
+    "logoUrl": "https://logo.clearbit.com/unj.ac.id"
+  },
+  {
+    "name": "Universitas Negeri Yogyakarta (UNY)",
+    "city": "Daerah Istimewa Yogyakarta",
+    "type": "universitas",
+    "logoUrl": "https://logo.clearbit.com/uny.ac.id"
+  },
+  {
+    "name": "Universitas Negeri Surabaya (UNESA)",
+    "city": "Jawa Timur",
+    "type": "universitas",
+    "logoUrl": "https://logo.clearbit.com/unesa.ac.id"
+  },
+  {
+    "name": "Universitas Negeri Medan (UNIMED)",
+    "city": "Sumatera Utara",
+    "type": "universitas",
+    "logoUrl": "https://logo.clearbit.com/unimed.ac.id"
+  },
+  {
+    "name": "Universitas Negeri Semarang (UNNES)",
+    "city": "Jawa Tengah",
+    "type": "universitas",
+    "logoUrl": "https://logo.clearbit.com/unnes.ac.id"
+  },
+  {
+    "name": "Universitas Sultan Ageng Tirtayasa (UNTIRTA)",
+    "city": "Banten",
+    "type": "universitas",
+    "logoUrl": "https://logo.clearbit.com/untirta.ac.id"
+  },
+  {
+    "name": "Universitas Trunojoyo Madura (UTM)",
+    "city": "Jawa Timur",
+    "type": "universitas",
+    "logoUrl": "https://logo.clearbit.com/utm.ac.id"
+  },
+  {
+    "name": "Universitas Khairun (UNKHAIR)",
+    "city": "Maluku Utara",
+    "type": "universitas",
+    "logoUrl": "https://logo.clearbit.com/unkhair.ac.id"
+  },
+  {
+    "name": "Universitas Papua (UNIPA)",
+    "city": "Papua Barat",
+    "type": "universitas",
+    "logoUrl": "https://logo.clearbit.com/unipa.ac.id"
+  },
+  {
+    "name": "Universitas Malikussaleh (UNIMAL)",
+    "city": "Aceh",
+    "type": "universitas",
+    "logoUrl": "https://logo.clearbit.com/unimal.ac.id"
+  },
+  {
+    "name": "Universitas Negeri Gorontalo (UNG)",
+    "city": "Gorontalo",
+    "type": "universitas",
+    "logoUrl": "https://logo.clearbit.com/ung.ac.id"
+  },
+  {
+    "name": "Universitas Pendidikan Ganesha (UNDIKSHA)",
+    "city": "Bali",
+    "type": "universitas",
+    "logoUrl": "https://logo.clearbit.com/undiksha.ac.id"
+  },
+  {
+    "name": "Universitas Bangka Belitung (UBB)",
+    "city": "Bangka Belitung",
+    "type": "universitas",
+    "logoUrl": "https://logo.clearbit.com/ubb.ac.id"
+  },
+  {
+    "name": "Universitas Borneo Tarakan (UBT)",
+    "city": "Kalimantan Utara",
+    "type": "universitas",
+    "logoUrl": "https://logo.clearbit.com/ubt.ac.id"
+  },
+  {
+    "name": "Universitas Musamus Merauke (UNMUS)",
+    "city": "Papua Selatan",
+    "type": "universitas",
+    "logoUrl": "https://logo.clearbit.com/unmus.ac.id"
+  },
+  {
+    "name": "Universitas Maritim Raja Ali Haji (UMRAH)",
+    "city": "Kepulauan Riau",
+    "type": "universitas",
+    "logoUrl": "https://logo.clearbit.com/umrah.ac.id"
+  },
+  {
+    "name": "Universitas Samudra (UNSAM)",
+    "city": "Aceh",
+    "type": "universitas",
+    "logoUrl": "https://logo.clearbit.com/unsam.ac.id"
+  },
+  {
+    "name": "Universitas Sulawesi Barat (UNSULBAR)",
+    "city": "Sulawesi Barat",
+    "type": "universitas",
+    "logoUrl": "https://logo.clearbit.com/unsulbar.ac.id"
+  },
+  {
+    "name": "Universitas Sembilanbelas November (USN)",
+    "city": "Sulawesi Tenggara",
+    "type": "universitas",
+    "logoUrl": "https://logo.clearbit.com/usn.ac.id"
+  },
+  {
+    "name": "Universitas Tidar (UNTIDAR)",
+    "city": "Jawa Tengah",
+    "type": "universitas",
+    "logoUrl": "https://logo.clearbit.com/untidar.ac.id"
+  },
+  {
+    "name": "Universitas Siliwangi (UNSIL)",
+    "city": "Jawa Barat",
+    "type": "universitas",
+    "logoUrl": "https://logo.clearbit.com/unsil.ac.id"
+  },
+  {
+    "name": "Universitas Teuku Umar (UTU)",
+    "city": "Aceh",
+    "type": "universitas",
+    "logoUrl": "https://logo.clearbit.com/utu.ac.id"
+  },
+  {
+    "name": "Universitas Pembangunan Nasional \"Veteran\" Jawa Timur (UPNVJT)",
+    "city": "Jawa Timur",
+    "type": "universitas",
+    "logoUrl": "https://logo.clearbit.com/upnvjt.ac.id"
+  },
+  {
+    "name": "Universitas Timor (UNIMOR)",
+    "city": "Nusa Tenggara Timur",
+    "type": "universitas",
+    "logoUrl": "https://logo.clearbit.com/unimor.ac.id"
+  },
+  {
+    "name": "Universitas Pembangunan Nasional \"Veteran\" Jakarta (UPNVJ)",
+    "city": "DKI Jakarta",
+    "type": "universitas",
+    "logoUrl": "https://logo.clearbit.com/upnvj.ac.id"
+  },
+  {
+    "name": "Universitas Pembangunan Nasional \"Veteran\" Yogyakarta (UPNVYK)",
+    "city": "Daerah Istimewa Yogyakarta",
+    "type": "universitas",
+    "logoUrl": "https://logo.clearbit.com/upnvyk.ac.id"
+  },
+  {
+    "name": "Universitas Singaperbangsa Karawang (UNSIKA)",
+    "city": "Jawa Barat",
+    "type": "universitas",
+    "logoUrl": "https://logo.clearbit.com/unsika.ac.id"
+  },
+  {
+    "name": "Institut Teknologi Bandung (ITB)",
+    "city": "Jawa Barat",
+    "type": "institut",
+    "logoUrl": "https://logo.clearbit.com/itb.ac.id"
+  },
+  {
+    "name": "Institut Teknologi Sepuluh Nopember (ITS)",
+    "city": "Jawa Timur",
+    "type": "institut",
+    "logoUrl": "https://logo.clearbit.com/its.ac.id"
+  },
+  {
+    "name": "Institut Pertanian Bogor (IPB)",
+    "city": "Jawa Barat",
+    "type": "institut",
+    "logoUrl": "https://logo.clearbit.com/ipb.ac.id"
+  },
+  {
+    "name": "Institut Seni Indonesia Yogyakarta (ISI Yogyakarta)",
+    "city": "Daerah Istimewa Yogyakarta",
+    "type": "institut",
+    "logoUrl": "https://logo.clearbit.com/isiyogyakarta.ac.id"
+  },
+  {
+    "name": "Institut Seni Indonesia Bali (ISI Bali)",
+    "city": "Bali",
+    "type": "institut",
+    "logoUrl": "https://logo.clearbit.com/isibali.ac.id"
+  },
+  {
+    "name": "Institut Seni Indonesia Surakarta (ISI Surakarta)",
+    "city": "Jawa Tengah",
+    "type": "institut",
+    "logoUrl": "https://logo.clearbit.com/isisurakarta.ac.id"
+  },
+  {
+    "name": "Institut Seni Indonesia Padang Panjang (ISI Padang Panjang)",
+    "city": "Sumatera Barat",
+    "type": "institut",
+    "logoUrl": "https://logo.clearbit.com/isipadangpanjang.ac.id"
+  },
+  {
+    "name": "Institut Seni Budaya Indonesia Bandung (ISBI Bandung)",
+    "city": "Jawa Barat",
+    "type": "institut",
+    "logoUrl": "https://logo.clearbit.com/isbibandung.ac.id"
+  },
+  {
+    "name": "Institut Seni Budaya Indonesia Aceh (ISBI Aceh)",
+    "city": "Aceh",
+    "type": "institut",
+    "logoUrl": "https://logo.clearbit.com/isbiaceh.ac.id"
+  },
+  {
+    "name": "Institut Seni Budaya Indonesia Tanah Papua (ISBI Tanah Papua)",
+    "city": "Papua",
+    "type": "institut",
+    "logoUrl": "https://logo.clearbit.com/isbitanahpapua.ac.id"
+  },
+  {
+    "name": "Institut Teknologi Kalimantan (ITK)",
+    "city": "Kalimantan Timur",
+    "type": "institut",
+    "logoUrl": "https://logo.clearbit.com/itk.ac.id"
+  },
+  {
+    "name": "Institut Teknologi Sumatera (ITERA)",
+    "city": "Lampung",
+    "type": "institut",
+    "logoUrl": "https://logo.clearbit.com/itera.ac.id"
+  },
+  {
+    "name": "Institut Teknologi Bacharuddin Jusuf Habibie (ITH)",
+    "city": "Sulawesi Selatan",
+    "type": "institut",
+    "logoUrl": "https://logo.clearbit.com/ith.ac.id"
+  },
+  {
+    "name": "Institut Seni Budaya Indonesia Kalimantan Timur (ISBI Kaltim)",
+    "city": "Kalimantan Timur",
+    "type": "institut",
+    "logoUrl": "https://logo.clearbit.com/isbikaltim.ac.id"
+  },
+  {
+    "name": "Institut Seni Budaya Indonesia Sulawesi Selatan (ISBI Sulsel)",
+    "city": "Sulawesi Selatan",
+    "type": "institut",
+    "logoUrl": "https://logo.clearbit.com/isbisulsel.ac.id"
+  },
+  {
+    "name": "Politeknik Manufaktur Bandung (POLMAN)",
+    "city": "Jawa Barat",
+    "type": "politeknik",
+    "logoUrl": "https://logo.clearbit.com/polman.ac.id"
+  },
+  {
+    "name": "Politeknik Negeri Jakarta (PNJ)",
+    "city": "DKI Jakarta",
+    "type": "politeknik",
+    "logoUrl": "https://logo.clearbit.com/pnj.ac.id"
+  },
+  {
+    "name": "Politeknik Negeri Medan (POLMED)",
+    "city": "Sumatera Utara",
+    "type": "politeknik",
+    "logoUrl": "https://logo.clearbit.com/polmed.ac.id"
+  },
+  {
+    "name": "Politeknik Negeri Bandung (POLBAN)",
+    "city": "Jawa Barat",
+    "type": "politeknik",
+    "logoUrl": "https://logo.clearbit.com/polban.ac.id"
+  },
+  {
+    "name": "Politeknik Negeri Semarang (POLINES)",
+    "city": "Jawa Tengah",
+    "type": "politeknik",
+    "logoUrl": "https://logo.clearbit.com/polines.ac.id"
+  },
+  {
+    "name": "Politeknik Negeri Sriwijaya (POLSRI)",
+    "city": "Sumatera Selatan",
+    "type": "politeknik",
+    "logoUrl": "https://logo.clearbit.com/polsri.ac.id"
+  },
+  {
+    "name": "Politeknik Negeri Lampung (POLINELA)",
+    "city": "Lampung",
+    "type": "politeknik",
+    "logoUrl": "https://logo.clearbit.com/polinela.ac.id"
+  },
+  {
+    "name": "Politeknik Negeri Ambon (POLNAM)",
+    "city": "Maluku",
+    "type": "politeknik",
+    "logoUrl": "https://logo.clearbit.com/polnam.ac.id"
+  },
+  {
+    "name": "Politeknik Negeri Padang (PNP)",
+    "city": "Sumatera Barat",
+    "type": "politeknik",
+    "logoUrl": "https://logo.clearbit.com/pnp.ac.id"
+  },
+  {
+    "name": "Politeknik Negeri Bali (PNB)",
+    "city": "Bali",
+    "type": "politeknik",
+    "logoUrl": "https://logo.clearbit.com/pnb.ac.id"
+  },
+  {
+    "name": "Politeknik Negeri Pontianak (POLNEP)",
+    "city": "Kalimantan Barat",
+    "type": "politeknik",
+    "logoUrl": "https://logo.clearbit.com/polnep.ac.id"
+  },
+  {
+    "name": "Politeknik Negeri Ujung Pandang (PNUP)",
+    "city": "Sulawesi Selatan",
+    "type": "politeknik",
+    "logoUrl": "https://logo.clearbit.com/pnup.ac.id"
+  },
+  {
+    "name": "Politeknik Negeri Manado (POLIMDO)",
+    "city": "Sulawesi Utara",
+    "type": "politeknik",
+    "logoUrl": "https://logo.clearbit.com/polimdo.ac.id"
+  },
+  {
+    "name": "Politeknik Perkapalan Negeri Surabaya (PPNS)",
+    "city": "Jawa Timur",
+    "type": "politeknik",
+    "logoUrl": "https://logo.clearbit.com/ppns.ac.id"
+  },
+  {
+    "name": "Politeknik Negeri Banjarmasin (POLIBAN)",
+    "city": "Kalimantan Selatan",
+    "type": "politeknik",
+    "logoUrl": "https://logo.clearbit.com/poliban.ac.id"
+  },
+  {
+    "name": "Politeknik Negeri Lhokseumawe (PNL)",
+    "city": "Aceh",
+    "type": "politeknik",
+    "logoUrl": "https://logo.clearbit.com/pnl.ac.id"
+  },
+  {
+    "name": "Politeknik Negeri Kupang (PNK)",
+    "city": "Nusa Tenggara Timur",
+    "type": "politeknik",
+    "logoUrl": "https://logo.clearbit.com/pnk.ac.id"
+  },
+  {
+    "name": "Politeknik Elektronika Negeri Surabaya (PENS)",
+    "city": "Jawa Timur",
+    "type": "politeknik",
+    "logoUrl": "https://logo.clearbit.com/pens.ac.id"
+  },
+  {
+    "name": "Politeknik Negeri Jember (POLIJE)",
+    "city": "Jawa Timur",
+    "type": "politeknik",
+    "logoUrl": "https://logo.clearbit.com/polije.ac.id"
+  },
+  {
+    "name": "Politeknik Pertanian Negeri Pangkajene Kepulauan (PPNP)",
+    "city": "Sulawesi Selatan",
+    "type": "politeknik",
+    "logoUrl": "https://logo.clearbit.com/ppnp.ac.id"
+  },
+  {
+    "name": "Politeknik Pertanian Negeri Kupang (PPNK)",
+    "city": "Nusa Tenggara Timur",
+    "type": "politeknik",
+    "logoUrl": "https://logo.clearbit.com/ppnk.ac.id"
+  },
+  {
+    "name": "Politeknik Perikanan Negeri Tual (POLIKANT)",
+    "city": "Maluku",
+    "type": "politeknik",
+    "logoUrl": "https://logo.clearbit.com/polikant.ac.id"
+  },
+  {
+    "name": "Politeknik Negeri Malang (POLINEMA)",
+    "city": "Jawa Timur",
+    "type": "politeknik",
+    "logoUrl": "https://logo.clearbit.com/polinema.ac.id"
+  },
+  {
+    "name": "Politeknik Pertanian Negeri Samarinda (POLITANI Samarinda)",
+    "city": "Kalimantan Timur",
+    "type": "politeknik",
+    "logoUrl": "https://logo.clearbit.com/politanisamarinda.ac.id"
+  },
+  {
+    "name": "Politeknik Pertanian Negeri Payakumbuh (PPNP)",
+    "city": "Sumatera Barat",
+    "type": "politeknik",
+    "logoUrl": "https://logo.clearbit.com/ppnp.ac.id"
+  },
+  {
+    "name": "Politeknik Negeri Samarinda (POLNES)",
+    "city": "Kalimantan Timur",
+    "type": "politeknik",
+    "logoUrl": "https://logo.clearbit.com/polnes.ac.id"
+  },
+  {
+    "name": "Politeknik Negeri Media Kreatif (POLIMEDIA)",
+    "city": "DKI Jakarta",
+    "type": "politeknik",
+    "logoUrl": "https://logo.clearbit.com/polimedia.ac.id"
+  },
+  {
+    "name": "Politeknik Manufaktur Negeri Bangka Belitung (POLMANBABEL)",
+    "city": "Kepulauan Bangka Belitung",
+    "type": "politeknik",
+    "logoUrl": "https://logo.clearbit.com/polmanbabel.ac.id"
+  },
+  {
+    "name": "Politeknik Negeri Batam (POLIBATAM)",
+    "city": "Kepulauan Riau",
+    "type": "politeknik",
+    "logoUrl": "https://logo.clearbit.com/polibatam.ac.id"
+  },
+  {
+    "name": "Politeknik Negeri Nusa Utara (POLNUSTAR)",
+    "city": "Sulawesi Utara",
+    "type": "politeknik",
+    "logoUrl": "https://logo.clearbit.com/polnustar.ac.id"
+  },
+  {
+    "name": "Politeknik Negeri Bengkalis (POLBENG)",
+    "city": "Riau",
+    "type": "politeknik",
+    "logoUrl": "https://logo.clearbit.com/polbeng.ac.id"
+  },
+  {
+    "name": "Politeknik Negeri Balikpapan (POLTEKBA)",
+    "city": "Kalimantan Timur",
+    "type": "politeknik",
+    "logoUrl": "https://logo.clearbit.com/poltekba.ac.id"
+  },
+  {
+    "name": "Politeknik Negeri Madura (POLTERA)",
+    "city": "Jawa Timur",
+    "type": "politeknik",
+    "logoUrl": "https://logo.clearbit.com/poltera.ac.id"
+  },
+  {
+    "name": "Politeknik Maritim Negeri Indonesia (POLIMARIN)",
+    "city": "Jawa Tengah",
+    "type": "politeknik",
+    "logoUrl": "https://logo.clearbit.com/polimarin.ac.id"
+  },
+  {
+    "name": "Politeknik Negeri Banyuwangi (POLIWANGI)",
+    "city": "Jawa Timur",
+    "type": "politeknik",
+    "logoUrl": "https://logo.clearbit.com/poliwangi.ac.id"
+  },
+  {
+    "name": "Politeknik Negeri Madiun (PNM)",
+    "city": "Jawa Timur",
+    "type": "politeknik",
+    "logoUrl": "https://logo.clearbit.com/pnm.ac.id"
+  },
+  {
+    "name": "Politeknik Negeri Fakfak (POLINEF)",
+    "city": "Papua Barat",
+    "type": "politeknik",
+    "logoUrl": "https://logo.clearbit.com/polinef.ac.id"
+  },
+  {
+    "name": "Politeknik Negeri Sambas (POLTESA)",
+    "city": "Kalimantan Barat",
+    "type": "politeknik",
+    "logoUrl": "https://logo.clearbit.com/poltesa.ac.id"
+  },
+  {
+    "name": "Politeknik Negeri Tanah Laut (POLITALA)",
+    "city": "Kalimantan Selatan",
+    "type": "politeknik",
+    "logoUrl": "https://logo.clearbit.com/politala.ac.id"
+  },
+  {
+    "name": "Politeknik Negeri Subang (POLSUB)",
+    "city": "Jawa Barat",
+    "type": "politeknik",
+    "logoUrl": "https://logo.clearbit.com/polsub.ac.id"
+  },
+  {
+    "name": "Politeknik Negeri Ketapang (POLITAP)",
+    "city": "Kalimantan Barat",
+    "type": "politeknik",
+    "logoUrl": "https://logo.clearbit.com/politap.ac.id"
+  },
+  {
+    "name": "Politeknik Negeri Cilacap (PNC)",
+    "city": "Jawa Tengah",
+    "type": "politeknik",
+    "logoUrl": "https://logo.clearbit.com/pnc.ac.id"
+  },
+  {
+    "name": "Politeknik Negeri Indramayu (POLINDRA)",
+    "city": "Jawa Barat",
+    "type": "politeknik",
+    "logoUrl": "https://logo.clearbit.com/polindra.ac.id"
+  },
+  {
+    "name": "Politeknik Negeri Nunukan (PNN)",
+    "city": "Kalimantan Utara",
+    "type": "politeknik",
+    "logoUrl": "https://logo.clearbit.com/pnn.ac.id"
+  }
+]
