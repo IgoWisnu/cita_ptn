@@ -76,88 +76,99 @@ async function seed() {
 
     // 4. Seed Subtests
     console.log('🌱 Seeding Subtests...');
-    const subtestMat = await Subtest.create({
-      tryoutId: tryout.id,
-      title: 'Penalaran Matematika',
-      durationMinutes: 10, // Short for testing
-      orderIndex: 1
-    });
+    const subtestsData = [
+      { title: 'Penalaran Umum', durationMinutes: 30, orderIndex: 1 },
+      { title: 'Pengetahuan dan Pemahaman Umum', durationMinutes: 15, orderIndex: 2 },
+      { title: 'Pemahaman Bacaan dan Menulis', durationMinutes: 25, orderIndex: 3 },
+      { title: 'Pengetahuan Kuantitatif', durationMinutes: 20, orderIndex: 4 },
+      { title: 'Literasi dalam Bahasa Indonesia', durationMinutes: 45, orderIndex: 5 },
+      { title: 'Literasi dalam Bahasa Inggris', durationMinutes: 30, orderIndex: 6 },
+      { title: 'Penalaran Matematika', durationMinutes: 30, orderIndex: 7 }
+    ];
 
-    const subtestIndo = await Subtest.create({
-      tryoutId: tryout.id,
-      title: 'Literasi Bahasa Indonesia',
-      durationMinutes: 15,
-      orderIndex: 2
-    });
+    const subtests = [];
+    for (const sub of subtestsData) {
+      const s = await Subtest.create({
+        tryoutId: tryout.id,
+        title: sub.title,
+        durationMinutes: sub.durationMinutes,
+        orderIndex: sub.orderIndex
+      });
+      subtests.push(s);
+    }
+    const subtestMap = new Map(subtests.map(s => [s.title, s.id]));
 
-    // 5. Seed Passages
-    console.log('🌱 Seeding Passages...');
-    const passageIndo = await Passage.create({
-      title: 'Perkembangan Artificial Intelligence',
-      content: 'Kecerdasan Buatan (AI) telah berkembang pesat dalam dekade terakhir. Dari sistem berbasis aturan sederhana hingga jaringan saraf dalam yang kompleks, AI kini mampu mengolah bahasa alami, mendiagnosis penyakit, dan mengemudikan kendaraan secara otonom. Namun, perkembangan ini juga memicu kekhawatiran etis terkait privasi data, potensi bias algoritma, dan masa depan tenaga kerja manusia.'
-    });
+    // 5. Seed Passages & Question Rules dynamically from questions.json
+    console.log('🌱 Loading and Seeding Questions from JSON...');
+    const questionsJsonPath = path.resolve('src/data/questions.json');
+    const questionsData = JSON.parse(fs.readFileSync(questionsJsonPath, 'utf8'));
 
-    // 6. Seed Question Rules
-    console.log('🌱 Seeding Question Rules...');
-    const ruleStandard = await QuestionRule.create({
-      name: 'Pilihan Ganda Biasa',
-      instruction: 'Pilihlah salah satu jawaban yang paling tepat dari pilihan A, B, C, D, atau E.'
-    });
+    const passagesCache = new Map();
+    const rulesCache = new Map();
 
-    // 7. Seed Questions
-    console.log('🌱 Seeding Questions...');
-    
-    // Math questions
-    await Question.create({
-      subtestId: subtestMat.id,
-      ruleId: ruleStandard.id,
-      content: 'Jika x + 3 = 7 dan 2y - 1 = 9, berapakah nilai dari x * y?',
-      optionA: '12',
-      optionB: '16',
-      optionC: '20',
-      optionD: '24',
-      optionE: '30',
-      correctAnswer: 'C' // x=4, y=5, 4*5 = 20
-    });
+    const ruleInstructions = {
+      'Pilihan Ganda Biasa': 'Pilihlah salah satu jawaban yang paling tepat dari pilihan A, B, C, D, atau E.',
+      'Pilihan Ganda Kompleks': 'Tentukan apakah setiap pernyataan berikut Benar (B) atau Salah (S) berdasarkan teks.',
+      'Isian Singkat': 'Jawablah dengan mengisi nilai numerik akhir saja (tanpa satuan).'
+    };
 
-    await Question.create({
-      subtestId: subtestMat.id,
-      ruleId: ruleStandard.id,
-      content: 'Sebuah toko baju memberikan diskon sebesar 20%. Jika harga sebuah kemeja setelah diskon adalah Rp 160.000, berapakah harga asli kemeja tersebut?',
-      optionA: 'Rp 180.000',
-      optionB: 'Rp 200.000',
-      optionC: 'Rp 220.000',
-      optionD: 'Rp 240.000',
-      optionE: 'Rp 250.000',
-      correctAnswer: 'B' // 160.000 / 0.8 = 200.000
-    });
+    for (const qData of questionsData) {
+      let passageId = null;
+      let ruleId = null;
 
-    // Indonesian questions
-    await Question.create({
-      subtestId: subtestIndo.id,
-      passageId: passageIndo.id,
-      ruleId: ruleStandard.id,
-      content: 'Berdasarkan teks di atas, apa salah satu kekhawatiran etis yang ditimbulkan dari perkembangan AI?',
-      optionA: 'Kecepatan pengolahan data yang melambat',
-      optionB: 'Potensi bias algoritma dan privasi data',
-      optionC: 'Ketidakmampuan AI mengemudi secara otonom',
-      optionD: 'Ketiadaan minat masyarakat terhadap AI',
-      optionE: 'Biaya pembuatan sistem AI yang murah',
-      correctAnswer: 'B'
-    });
+      // Resolve Passage
+      if (qData.passageTitle) {
+        if (passagesCache.has(qData.passageTitle)) {
+          passageId = passagesCache.get(qData.passageTitle);
+        } else {
+          const passage = await Passage.create({
+            title: qData.passageTitle,
+            content: qData.passageContent
+          });
+          passageId = passage.id;
+          passagesCache.set(qData.passageTitle, passageId);
+        }
+      }
 
-    await Question.create({
-      subtestId: subtestIndo.id,
-      passageId: passageIndo.id,
-      ruleId: ruleStandard.id,
-      content: 'Kata "otonom" dalam paragraf di atas paling tepat didefinisikan sebagai...',
-      optionA: 'Menggunakan bahan bakar ramah lingkungan',
-      optionB: 'Bergerak dengan bantuan operator jarak jauh',
-      optionC: 'Memiliki kemampuan untuk mengontrol/bertindak sendiri',
-      optionD: 'Memiliki kecepatan yang sangat tinggi',
-      optionE: 'Dikendalikan sepenuhnya oleh komputer pusat',
-      correctAnswer: 'C'
-    });
+      // Resolve Question Rule
+      if (qData.ruleName) {
+        if (rulesCache.has(qData.ruleName)) {
+          ruleId = rulesCache.get(qData.ruleName);
+        } else {
+          const instruction = ruleInstructions[qData.ruleName] || 'Pilihlah jawaban yang paling tepat.';
+          const rule = await QuestionRule.create({
+            name: qData.ruleName,
+            instruction
+          });
+          ruleId = rule.id;
+          rulesCache.set(qData.ruleName, ruleId);
+        }
+      }
+
+      // Resolve Subtest ID
+      const subtestId = subtestMap.get(qData.subtestTitle);
+      if (!subtestId) {
+        console.warn(`⚠️ Warning: Subtest titled "${qData.subtestTitle}" not found in map.`);
+        continue;
+      }
+
+      // Create Question
+      await Question.create({
+        subtestId,
+        passageId,
+        ruleId,
+        type: qData.type,
+        content: qData.content,
+        optionA: qData.optionA,
+        optionB: qData.optionB,
+        optionC: qData.optionC,
+        optionD: qData.optionD,
+        optionE: qData.optionE,
+        correctAnswer: qData.correctAnswer
+      });
+    }
+
+    console.log(`✅ Loaded and seeded ${questionsData.length} tryout questions.`);
 
     console.log('🎉 Seeding successfully completed!');
     process.exit(0);

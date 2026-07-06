@@ -168,33 +168,38 @@ export default function init(sequelize) {
       allowNull: true,
       field: 'media_url'
     },
+    type: {
+      type: DataTypes.ENUM('pilihan_ganda', 'pilihan_kompleks', 'isian_singkat'),
+      allowNull: false,
+      defaultValue: 'pilihan_ganda'
+    },
     optionA: {
       type: DataTypes.TEXT,
-      allowNull: false,
+      allowNull: true,
       field: 'option_a'
     },
     optionB: {
       type: DataTypes.TEXT,
-      allowNull: false,
+      allowNull: true,
       field: 'option_b'
     },
     optionC: {
       type: DataTypes.TEXT,
-      allowNull: false,
+      allowNull: true,
       field: 'option_c'
     },
     optionD: {
       type: DataTypes.TEXT,
-      allowNull: false,
+      allowNull: true,
       field: 'option_d'
     },
     optionE: {
       type: DataTypes.TEXT,
-      allowNull: false,
+      allowNull: true,
       field: 'option_e'
     },
     correctAnswer: {
-      type: DataTypes.ENUM('A', 'B', 'C', 'D', 'E'),
+      type: DataTypes.TEXT,
       allowNull: false,
       field: 'correct_answer'
     }
@@ -285,7 +290,7 @@ export default function init(sequelize) {
       }
     },
     answer: {
-      type: DataTypes.ENUM('A', 'B', 'C', 'D', 'E'),
+      type: DataTypes.TEXT,
       allowNull: true
     },
     isDoubtful: {

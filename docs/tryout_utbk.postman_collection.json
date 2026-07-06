@@ -1,0 +1,409 @@
+{
+  "info": {
+    "_postman_id": "787c8052-a521-4f11-9a72-f123456789ab",
+    "name": "Tryout UTBK API",
+    "description": "API collection for testing the Tryout UTBK Express.js + Sequelize + Firebase backend. Supports local mocking headers by default.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Health Check",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/health",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "health"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Auth",
+      "item": [
+        {
+          "name": "Login / Sync Profile",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "x-mock-uid",
+                "value": "student-test-uid",
+                "description": "Mock user UID (development mode bypass)",
+                "type": "text"
+              },
+              {
+                "key": "x-mock-name",
+                "value": "Ahmad Dani",
+                "description": "Mock user display name",
+                "type": "text"
+              },
+              {
+                "key": "x-mock-email",
+                "value": "ahmaddani@gmail.com",
+                "description": "Mock user email address",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/api/auth/login",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "auth",
+                "login"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Profile (Me)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/auth/me",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "auth",
+                "me"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Update Profile",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"username\": \"Ahmad Dani Update\",\n  \"birthdate\": \"2008-11-20\",\n  \"city\": \"Surabaya\",\n  \"avatar_url\": \"https://lh3.googleusercontent.com/updated-avatar\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/api/auth/profile",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "auth",
+                "profile"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Logout / Revoke Session",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/auth/logout",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "auth",
+                "logout"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "University",
+      "item": [
+        {
+          "name": "List All Universities",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/universities",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "universities"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "List University Study Programs",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/universities/1/study-programs",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "universities",
+                "1",
+                "study-programs"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Update Target Priorities",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "[\n  {\n    \"universityId\": 1,\n    \"priorityNumber\": 1\n  },\n  {\n    \"universityId\": 2,\n    \"priorityNumber\": 2\n  }\n]",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/api/universities/targets",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "universities",
+                "targets"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Tryout",
+      "item": [
+        {
+          "name": "List Available Tryouts",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/tryouts",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "tryouts"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Start Subtest Session",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/tryouts/subtests/1/start",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "tryouts",
+                "subtests",
+                "1",
+                "start"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Subtest Questions",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/tryouts/subtests/1/questions",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "tryouts",
+                "subtests",
+                "1",
+                "questions"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Submit Question Answer",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"questionId\": 1,\n  \"answer\": \"C\",\n  \"isDoubtful\": false\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/api/tryouts/sessions/1/answers",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "tryouts",
+                "sessions",
+                "1",
+                "answers"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Submit Subtest (Complete Exam)",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/tryouts/sessions/1/submit",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "tryouts",
+                "sessions",
+                "1",
+                "submit"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Completed Session Review",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/tryouts/sessions/1/review",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "tryouts",
+                "sessions",
+                "1",
+                "review"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Dashboard",
+      "item": [
+        {
+          "name": "Get Dashboard Data",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/dashboard",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "dashboard"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ],
+  "auth": {
+    "type": "bearer",
+    "bearer": [
+      {
+        "key": "token",
+        "value": "{{token}}",
+        "type": "string"
+      }
+    ]
+  },
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "type": "text/javascript",
+        "exec": [
+          ""
+        ]
+      }
+    },
+    {
+      "listen": "test",
+      "script": {
+        "type": "text/javascript",
+        "exec": [
+          ""
+        ]
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://localhost:3000",
+      "type": "string"
+    },
+    {
+      "key": "token",
+      "value": "mock",
+      "type": "string"
+    }
+  ]
+}

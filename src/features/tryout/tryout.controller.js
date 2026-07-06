@@ -234,14 +234,6 @@ export async function submitAnswer(req, res, next) {
     const { questionId, answer, isDoubtful } = req.body;
     const userId = req.user.id;
 
-    // Validate answer choices
-    if (answer && !['A', 'B', 'C', 'D', 'E'].includes(answer)) {
-      return res.status(400).json({
-        success: false,
-        message: 'Invalid answer choice. Must be A, B, C, D, or E'
-      });
-    }
-
     // Check session
     const session = await UserSubtestSession.findByPk(sessionId);
     if (!session || session.userId !== userId) {
@@ -275,6 +267,32 @@ export async function submitAnswer(req, res, next) {
         success: false,
         message: 'Question does not belong to this subtest'
       });
+    }
+
+    // Validate answer choices based on question type
+    if (answer) {
+      if (question.type === 'pilihan_ganda') {
+        if (!['A', 'B', 'C', 'D', 'E'].includes(answer)) {
+          return res.status(400).json({
+            success: false,
+            message: 'Invalid answer choice. Must be A, B, C, D, or E'
+          });
+        }
+      } else if (question.type === 'isian_singkat') {
+        if (answer.trim().length > 255) {
+          return res.status(400).json({
+            success: false,
+            message: 'Short answer must be under 255 characters.'
+          });
+        }
+      } else if (question.type === 'pilihan_kompleks') {
+        if (answer.length > 1000) {
+          return res.status(400).json({
+            success: false,
+            message: 'Complex answer payload is too large.'
+          });
+        }
+      }
     }
 
     // Upsert answer

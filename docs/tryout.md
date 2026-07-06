@@ -111,6 +111,7 @@ Retrieves the questions, passages, and rules for a subtest.
         "subtestId": 1,
         "passageId": null,
         "ruleId": 1,
+        "type": "pilihan_ganda",
         "content": "Jika x + 3 = 7 dan 2y - 1 = 9, berapakah nilai dari x * y?",
         "mediaUrl": null,
         "optionA": "12",
@@ -123,6 +124,26 @@ Retrieves the questions, passages, and rules for a subtest.
           "id": 1,
           "name": "Pilihan Ganda Biasa",
           "instruction": "Pilihlah salah satu jawaban yang paling tepat dari pilihan A, B, C, D, atau E."
+        }
+      },
+      {
+        "id": 2,
+        "subtestId": 1,
+        "passageId": null,
+        "ruleId": 2,
+        "type": "isian_singkat",
+        "content": "Sebuah lingkaran memiliki jari-jari 7 cm. Berapakah luas lingkaran tersebut dalam cm persegi? (Gunakan pi = 22/7)",
+        "mediaUrl": null,
+        "optionA": null,
+        "optionB": null,
+        "optionC": null,
+        "optionD": null,
+        "optionE": null,
+        "passage": null,
+        "rule": {
+          "id": 2,
+          "name": "Isian Singkat",
+          "instruction": "Jawablah dengan mengisi nilai numerik akhir saja (tanpa satuan)."
         }
       }
     ],
